@@ -1,0 +1,30 @@
+{
+    "birlesim": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+    ],
+    "birlesim_sure_sn": 2.499999936844688e-06,
+    "kesisim": [
+        4,
+        5
+    ],
+    "kesisim_sure_sn": 1.600000359758269e-06,
+    "fark_a_eksi_b": [
+        1,
+        2,
+        3
+    ],
+    "fark_a_eksi_b_sure_sn": 8.999995770864189e-07,
+    "fark_b_eksi_a": [
+        6,
+        7,
+        8
+    ],
+    "fark_b_eksi_a_sure_sn": 6.999998731771484e-07
+}
