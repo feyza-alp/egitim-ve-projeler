@@ -1,0 +1,2 @@
+İşlem: Şifreleme | Kaynak: giris.txt -> Çıktı: sifreli.txt | Süre: 0.000011 sn
+İşlem: Çözme | Kaynak: sifreli.txt -> Çıktı: cozulmus.txt | Süre: 0.000015 sn
