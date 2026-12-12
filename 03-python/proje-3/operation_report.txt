@@ -1,0 +1,9 @@
+Kaynak Dosya: ornek_metin.txt
+Toplam Kelime Sayısı: 11
+Cümle Sayısı: 2
+Ortalama Kelime Uzunluğu: 5.82
+En Sık Kullanılan Kelime: benim (1 kez)
+Aranan Kelime: 'benim' -> Bulunan Adet: 1
+Değiştirilen Kelime Sayısı: 1
+Analiz Süresi: 0.010842 sn
+Arama/Değiştirme Süresi: 0.000245 sn
