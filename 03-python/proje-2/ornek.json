@@ -1,0 +1,23 @@
+{
+    "kitaplar": [
+        {
+            "ad": "1984",
+            "yazar": "George Orwell",
+            "isbn": "1001",
+            "adet": 2
+        },
+        {
+            "ad": "Suç ve Ceza",
+            "yazar": "Dostoyevski",
+            "isbn": "1002",
+            "adet": 1
+        },
+        {
+            "ad": "Dönüşüm",
+            "yazar": "Franz Kafka",
+            "isbn": "1003",
+            "adet": 5
+        }
+    ],
+    "odunc": []
+}
